@@ -1,4 +1,4 @@
-# Miss Bee — MVP Brochure Digital Dinámico
+# MVP Brochure Digital Dinámico
 
 Este proyecto es una muestra funcional de la **Propuesta 3: Catálogo tipo brochure digital dinámico**.
 
